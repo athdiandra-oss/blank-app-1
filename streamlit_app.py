@@ -20,3 +20,5 @@ Two (or more) newline characters in a row will result in a hard return.
 '''
 st.markdown(multi)
 st.button("Reset", type="primary")
+number = st.number_input("Insert a number")
+st.write("The current number is ", number)
